@@ -1,0 +1,2 @@
+# Tkinter viene incluido con el instalador oficial de Python para Windows.
+matplotlib>=3.6
