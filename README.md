@@ -8,7 +8,7 @@ IE313 / EE463 - Semestre 2026-2
 |---|---|---|---|
 | 1 | Juan Manuel | `nucleo.cpp`, `datos.py`, `datos_verificacion.csv` | manuelgonzalez-ui|
 | 2 | Ashlyn Camila | `interfaz.py`, `main.py` | _completar_ |
-| 3 | Juan Davila | `test_examen3.py`, `requirements.txt`, `README.md` | _completar_ |
+| 3 | Juan Davila | `test_examen3.py`, `requirements.txt`, `README.md` | jdavila-ctrl |
 
 ## Requisitos
 - Windows con Python 3.9 o superior (incluye Tkinter)
